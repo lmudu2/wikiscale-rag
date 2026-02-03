@@ -1,0 +1,9 @@
+groq
+python-dotenv
+kafka-python 
+qdrant-client 
+sentence-transformers
+requests
+redis
+gradio
+chainlit

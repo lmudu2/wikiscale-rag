@@ -1,0 +1,9 @@
+.env
+__pycache__/
+venv/
+env
+.DS_Store
+*.pyc
+qdrant_data/
+.files/
+.chainlit/
