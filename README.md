@@ -87,14 +87,8 @@ python worker.py
 ### Step 3: Run the Chat UI
 You have two options for the user interface:
 
-**Option A: Gradio UI (Simple)**
+**Gradio UI (Simple)**
 ```bash
 python gui.py
 ```
 *Open http://localhost:7860 in your browser.*
-
-**Option B: Chainlit UI (Advanced)**
-```bash
-chainlit run chat.py -w
-```
-*Open http://localhost:8000 in your browser.*

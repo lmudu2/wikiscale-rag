@@ -6,4 +6,3 @@ sentence-transformers
 requests
 redis
 gradio
-chainlit
